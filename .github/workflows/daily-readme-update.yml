@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       # Step 1: Update Lines of Code Stats
       - name: Update the Lines of Code written so far
         uses: anmol098/waka-readme-stats@master
@@ -32,6 +32,7 @@ jobs:
           SHOW_SHORT_INFO: False
           IGNORED_REPOS: "mrasadatik"
           SHOW_LOC_CHART: False
+          # WakaTime requires a personal OAuth token here, not the API key used by editor plugins.
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           SHOW_AI_CODE_TIME: false
