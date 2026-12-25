@@ -46,13 +46,13 @@
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.87 % 
-Tuesday                  358 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
-Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Thursday                 294 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
-Friday                   180 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-Saturday                 307 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-Sunday                   380 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.82 % 
+Tuesday                  358 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+Thursday                 294 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
+Friday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+Saturday                 307 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Sunday                   380 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
 ```
 
 
@@ -62,16 +62,17 @@ Sunday                   380 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    2 hrs 33 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Unknown Editor           1 hr 36 mins        ████████████████░░░░░░░░░   62.84 % 
+Zsh                      57 mins             █████████░░░░░░░░░░░░░░░░   37.16 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Terminal                 2 hrs 33 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    2 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 
