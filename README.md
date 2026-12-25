@@ -46,13 +46,13 @@
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   806 commits         ████████░░░░░░░░░░░░░░░░░   30.02 % 
-Tuesday                  358 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-Wednesday                375 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Thursday                 286 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.65 % 
-Friday                   177 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.59 % 
-Saturday                 303 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
-Sunday                   380 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
+Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.87 % 
+Tuesday                  358 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
+Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+Thursday                 294 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+Friday                   180 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+Saturday                 307 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
+Sunday                   380 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
 ```
 
 
@@ -62,22 +62,16 @@ Sunday                   380 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-TypeScript               2 hrs 18 mins       ███████████████░░░░░░░░░░   58.69 % 
-JSON                     1 hr 7 mins         ███████░░░░░░░░░░░░░░░░░░   28.57 % 
-Svelte                   17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
-Other                    9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
-JavaScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  3 hrs 42 mins       ████████████████████████░   94.63 % 
-OpenCode                 12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-arculetHQ                2 hrs 14 mins       ██████████████░░░░░░░░░░░   57.07 % 
-ewutc.com                1 hr 40 mins        ███████████░░░░░░░░░░░░░░   42.93 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  3 hrs 55 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
