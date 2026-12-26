@@ -46,12 +46,12 @@
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.73 % 
-Tuesday                  359 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.72 % 
+Tuesday                  359 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
+Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
 Thursday                 298 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
-Friday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
-Saturday                 310 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Friday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Saturday                 311 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
 Sunday                   380 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
 ```
 
@@ -62,17 +62,17 @@ Sunday                   380 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Other                    2 hrs 33 mins       █████████████████████████   100.00 % 
+Other                    4 hrs 57 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Unknown Editor           1 hr 36 mins        ████████████████░░░░░░░░░   62.84 % 
-Zsh                      57 mins             █████████░░░░░░░░░░░░░░░░   37.16 % 
+Zsh                      3 hrs 20 mins       █████████████████░░░░░░░░   67.50 % 
+Unknown Editor           1 hr 36 mins        ████████░░░░░░░░░░░░░░░░░   32.50 % 
 
 🐱‍💻 Projects: 
-Terminal                 2 hrs 33 mins       █████████████████████████   100.00 % 
+Terminal                 4 hrs 57 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 33 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 57 mins       █████████████████████████   100.00 % 
 ```
 
 
