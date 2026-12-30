@@ -62,17 +62,17 @@ Sunday                   380 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Other                    4 hrs 57 mins       █████████████████████████   100.00 % 
+Other                    6 hrs 41 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zsh                      3 hrs 20 mins       █████████████████░░░░░░░░   67.50 % 
-Unknown Editor           1 hr 36 mins        ████████░░░░░░░░░░░░░░░░░   32.50 % 
+Zsh                      5 hrs 4 mins        ███████████████████░░░░░░   75.89 % 
+Unknown Editor           1 hr 36 mins        ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
 
 🐱‍💻 Projects: 
-Terminal                 4 hrs 57 mins       █████████████████████████   100.00 % 
+Terminal                 6 hrs 41 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    4 hrs 57 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 
