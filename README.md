@@ -46,13 +46,13 @@
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.72 % 
+Monday                   808 commits         ███████░░░░░░░░░░░░░░░░░░   29.71 % 
 Tuesday                  359 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
 Wednesday                378 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
-Thursday                 298 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+Thursday                 299 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
 Friday                   185 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
-Saturday                 311 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-Sunday                   380 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
+Saturday                 311 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+Sunday                   380 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
 ```
 
 
@@ -62,17 +62,23 @@ Sunday                   380 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Other                    6 hrs 41 mins       █████████████████████████   100.00 % 
+Other                    13 hrs              ████████████████████░░░░░   79.25 % 
+TOML                     1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+JSON                     1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+Python                   40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
+Markdown                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🔥 Editors: 
-Zsh                      5 hrs 4 mins        ███████████████████░░░░░░   75.89 % 
-Unknown Editor           1 hr 36 mins        ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
+Zsh                      10 hrs              ███████████████░░░░░░░░░░   60.95 % 
+VS Code                  4 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   29.22 % 
+Unknown Editor           1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
 
 🐱‍💻 Projects: 
-Terminal                 6 hrs 41 mins       █████████████████████████   100.00 % 
+Terminal                 11 hrs 36 mins      ██████████████████░░░░░░░   70.78 % 
+arculet                  4 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   29.22 % 
 
 💻 Operating System: 
-Linux                    6 hrs 41 mins       █████████████████████████   100.00 % 
+Linux                    16 hrs 24 mins      █████████████████████████   100.00 % 
 ```
 
 
